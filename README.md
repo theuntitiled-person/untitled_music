@@ -1,4 +1,4 @@
-**Untitled Player _ _ _** 
+## Untitled Player _ _ _ 
 this app is trying to replicate the apple music art style but is able to play local files 
 this app is also in beta so if some bugs are found make a issue thread 
 this player is capable of DD+ (M4a), ALAC, FLAC, WAV, MP4 (for animated albums), MP3,
