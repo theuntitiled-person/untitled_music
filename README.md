@@ -8,7 +8,7 @@ this player is capable of DD+ (M4a), ALAC, FLAC, WAV, MP4 (for animated albums),
 there are plans for it but it will be put into the first stable release which may be released within like 3 days of the first beta ._.
 
 ## Installation
-you do need a computer (as far as i know...) but you can use a app like alt store, sideloadly, troll store, and side store. Also this app was tested on the iphone 18 pro max on IOS 27 so i dont know how it will work on different devices 
+you do need a computer (as far as i know... and this is only needed for the ipa. for the iphone since android can just install it.) but you can use a app like alt store, sideloadly, troll store, and side store. Also this app was tested on the iphone 18 pro max on IOS 27 so i dont know how it will work on different devices 
 
 ## Other Infomation
 the android version does differ from the IOS version due to android's code but some of the features that are in the IOS version may be added but who knows 
