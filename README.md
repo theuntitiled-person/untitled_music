@@ -9,3 +9,6 @@ there are plans for it but it will be put into the first stable release which ma
 
 ## Installation
 you do need a computer (as far as i know...) but you can use a app like alt store, sideloadly, troll store, and side store. Also this app was tested on the iphone 18 pro max on IOS 27 so i dont know how it will work on different devices 
+
+## Other Infomation
+the android version does differ from the IOS version due to android's code but some of the features that are in the IOS version may be added but who knows 
