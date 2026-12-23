@@ -12,3 +12,6 @@ you do need a computer (as far as i know... and this is only needed for the ipa.
 
 ## Other Infomation
 the android version does differ from the IOS version due to android's code but some of the features that are in the IOS version may be added but who knows 
+
+## Contact 
+if you need to contact me my discord is yourlocalmgklawnmower and my email is debtor.horsey6p@icloud.com
